@@ -966,21 +966,146 @@ let [newPage]await Promise.all([
 2.bringToFront(): Promise<void>: Brings page to front (activates tab).
 
 ====================================
-
-File Upload 
-File download
-
-MouseOperations +Keyboard operation
-
-svgElement
-
 Shadow dom element
+==========================
+What is shadow dom?
+-------------------- 
+-It is a browser feature which provides isolated Dom inside main HTML dom
+-To reuse element developer use shadow dom so reusable elements they can maintain
+
+htmlmaindocument--->shadow host--->#shadow root--->shadow element
+
+What is shadow host?
+---------------------
+- Parent tag of shadow-root is host
+- the element to which shadow dom tree is attached is called shadow host
+
+what is shadow root?
+--------------------
+- the root node of shadow dom element /tree is called shadow root
+- #shadow-root(open)
+- if any root is open then only we can automate it
+technically closed root we cannot automate
+
+How to automate any shadow element?
+========================================
+Playwright support auto-piercing where playwright automatically locate elements inside shadow dom
+boundaries and playwright does not required to travel/find host and root element like selenium
+-For many normal CSS/text/role locator operations, Playwright 
+automatically pierces open Shadow DOM boundaries. 
+-Xpath does not support for Shadow dom 
+====================================================================
+SVG Element Automation
+=========================
+- Element design with <svg> tag we can called (Scalable Vector Graphics) in Web page
+- SVG (Scalable Vector Graphics) is an XML-based image 
+format for two-dimensional graphics 
+that scales to any size without losing sharpness or clarity
+
+How to automate?
+=======================
+- use cssSelector
+- use xpath with name() or local name()
+
+//*[name()='svg']
+
+=============================================
+MouseOperations + Keyboard operation
+=============================================
+rightclick: click({button:'right'})
+doubleclick: dblclick()
+mousehover:hover()
+drag and drop: dragTo()
+
+Keywboard operation
+=================
+copy paste
+------------
+ 
+    windows
+    ----------------
+    Control+A: select entire text
+    Control+C: Copy
+    Control+V: paste
+
+    Mac
+    ---------------
+    Meta+A: select all
+    Meta+C: copy
+    Meta+V: paste
+
+    common solution
+    =====================
+    ControlOrMeta+A:select all
+    ControlOrMeta+C: copy
+    ControlOrMeta+V: paste
+
+press any key
+
+=====================================================
+File Upload 
+================
+1.where element is present with type="file"
+here use playwright method setInputFiles([""])
+
+2. Where element is present without type="file"
+here we have to use event
+filechooser event
+
+File download
+download event
+===============================================
+
+Sceenshot
+==============
+https://playwright.dev/docs/screenshots
+===================
+Reporting Labs Report 
+=========================
+smart report for playwright
+https://www.npmjs.com/package/reporting-labs
+
+step1:
+npm i -D reporting-labs@latest
+
+2. Create the config file
+npx reporting-labs init
+
+3. Add the reporter to playwright.config.ts
+
+import { defineConfig } from '@playwright/test';
+import reportingLabs from './reporting-labs.config';
+
+export default defineConfig({
+  reporter: [
+    ['list'],
+    ['reporting-labs', reportingLabs],   // <- add this line
+  ],
+});
 
 Assertions
+===============
+To validate current state of application we use assertion
+-PW support two types of aassertion
 
-Playwright Codegen
+1.hard assertion
+----------------
+- by default Pw support hard assertion
+- If assertion fail then pw will stop execution on that failure line
+
+expect()
+
+2.soft assertion
+----------------
+- If assertion fail pw continues execution
+
+expect.soft()
+
+========================================
+Tags
 grouping
 Hooks
+Playwright Codegen
 
 Framework Design
 
