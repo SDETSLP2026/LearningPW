@@ -15,16 +15,12 @@ test("Test for Shadow DOM element for open root", async ({ page }) => {
     let text2: string = await page.getByText("Laptops").last().innerText();
     console.log("Text2: " + text2);
 
-    //blog link: ShadowDOM element
-    await page.getByText("Blog").last().click();
-    await page.waitForTimeout(2000);
-
     //Assertion for URL must contains tools
     await expect(page).toHaveURL(/tools/);
     console.log("User navigated to blog page...!");
 
     //Go Back
-    await page.goBack();
+    await page.goBack(); //Need to navigate back as blog link opened a new page
 
     //fileUpload: ShadowDOM element
     await page.locator("input[type='file']").last().setInputFiles("src/Files/Appiumsetup.txt");
@@ -54,7 +50,7 @@ test("Test for ShadowDOM elements", async ({ page }) => {
     await page.waitForTimeout(2000);
 })
 
-test("Test for closed shadow dom element", async ({ page }) => {
+test("Test for closed Shadow DOM element", async ({ page }) => {
 
     await page.goto("https://naveenautomationlabs.com/opencart/ui/shadow-dom.html");
 
@@ -63,12 +59,12 @@ test("Test for closed shadow dom element", async ({ page }) => {
     //element is with closed root
     await page.locator("#closed-input").fill("Automating closed dom element");//error
 
-    //error as element is inside closed dom
+    //error as element is inside closed DOM
 
     await page.waitForTimeout(2000);
 })
 
-test.only("Test for closed shadow dom element with solution", async ({ page }) => {
+test.only("Test for closed Shadow DOM element with solution", async ({ page }) => {
 
     await page.goto("https://naveenautomationlabs.com/opencart/ui/shadow-dom.html");
 
@@ -82,7 +78,7 @@ test.only("Test for closed shadow dom element with solution", async ({ page }) =
     //element is with closed root
     //await page.locator("#closed-input").fill("Automating closed dom element");
 
-    await page.keyboard.type("Automating closed dom element with keyboard op")
+    await page.keyboard.type("Automating closed dom element with keyboard actions.")
 
     await page.waitForTimeout(2000);
 })

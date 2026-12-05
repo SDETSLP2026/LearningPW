@@ -1,3 +1,11 @@
+/*
+SVG i.e. scalar vector graph elements (icons) sometimes cannot identified using xPaths
+//*[name()='svg']
+//*[local-name()='svg']
+
+
+*/
+
 import { test, expect, Locator } from "@playwright/test";
 
 test("Test for SVG elements with xpath name()/local-name()", async ({ page }) => {
