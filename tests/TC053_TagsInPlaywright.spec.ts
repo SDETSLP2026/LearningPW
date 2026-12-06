@@ -50,7 +50,7 @@ test("TC for OpenCart Application @functional", async ({ page }) => {
 
 //object based tag added in version 1.40 or 45 {tag:"@smoke"}
 
-test("Test for Open cart application {tag:'@smoke'}", async ({ page }) => {
+test("TC for OpenCart Application {tag:'@smoke'}", async ({ page }) => {
     await page.goto("https://tutorialsninja.com/demo/index.php?");
     await expect(page).toHaveTitle("Your Store");
 

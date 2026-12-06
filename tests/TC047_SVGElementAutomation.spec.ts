@@ -1,9 +1,7 @@
 /*
 SVG i.e. scalar vector graph elements (icons) sometimes cannot identified using xPaths
-//*[name()='svg']
-//*[local-name()='svg']
-
-
+    //*[name()='svg']
+    //*[local-name()='svg']
 */
 
 import { test, expect, Locator } from "@playwright/test";
@@ -26,7 +24,7 @@ test("Test for SVG elements with xpath name()/local-name()", async ({ page }) =>
     await page.waitForTimeout(2000);
 })
 
-test.only("Test for forecasting map which is a SVG element", async ({ page }) => {
+test("Test for forecasting map which is a SVG element", async ({ page }) => {
 
     await page.goto("https://petdiseasealerts.org/alerts-map#/");
 
