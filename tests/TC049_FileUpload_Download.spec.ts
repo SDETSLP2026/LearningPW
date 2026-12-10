@@ -35,6 +35,7 @@ test("Test for multiple files upload", async ({ page }) => {
     //Upload file or multiple files into <input type="file">
     //For inputs with a [webkitdirectory] attribute, only a single directory path is supported.
 
+    //Array of files are provided with multiple file names
     await page.locator("#multipleFilesInput").setInputFiles(["src/Files/Appiumsetup.txt", "src/Files/Automate API E2E scenarios.pdf"]);
 
     await page.getByText("Upload Multiple Files").click();
@@ -76,7 +77,7 @@ test("Test for File Download", async ({ page }) => {
     let [downloadedFile] =
         await Promise.all([
             page.waitForEvent('download'),
-            page.locator("//a[text()='hello.txt']").click()
+            page.locator("//a[text()='textfile.txt']").click()
         ])
 
     //Get the filename: suggestedFileName
@@ -84,7 +85,7 @@ test("Test for File Download", async ({ page }) => {
 
     //save file in download folder
     //Copy the download to a user-specified path.
-    await downloadedFile.saveAs("src/Download/" + downloadedFile.suggestedFilename())
+    await downloadedFile.saveAs("src/download/" + downloadedFile.suggestedFilename())
 
     await page.waitForTimeout(2000);
 })

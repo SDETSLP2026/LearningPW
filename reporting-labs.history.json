@@ -1,0 +1,547 @@
+[
+ {
+  "time": 1796657530114,
+  "duration": 26335.566,
+  "passed": 4,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 4,
+  "tests": {
+   "chromium::tests/TC049_FileUpload_Download.spec.ts::Test for single file upload": [
+    "p",
+    8090
+   ],
+   "chromium::tests/TC049_FileUpload_Download.spec.ts::Test for multiple files upload": [
+    "p",
+    9976
+   ],
+   "chromium::tests/TC049_FileUpload_Download.spec.ts::Test file upload where type=file is not available": [
+    "p",
+    4901
+   ],
+   "chromium::tests/TC049_FileUpload_Download.spec.ts::Test for File Download": [
+    "p",
+    11129
+   ]
+  }
+ },
+ {
+  "time": 1796659103880,
+  "duration": 9516.596000000001,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/TC051_Hard_Soft_Assertion.spec.ts::Test for Hard Assertion": [
+    "p",
+    3403
+   ]
+  }
+ },
+ {
+  "time": 1796659194402,
+  "duration": 19020.666,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/TC051_Hard_Soft_Assertion.spec.ts::Test for Soft Assertion": [
+    "f",
+    9682
+   ]
+  }
+ },
+ {
+  "time": 1796815374794,
+  "duration": 20435.429,
+  "passed": 2,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 3,
+  "tests": {
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 1 › TC for Google Application": [
+    "p",
+    3664
+   ],
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 1 › TC for CRM Application": [
+    "p",
+    4914
+   ],
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 1 › TC for OpenCart Application": [
+    "f",
+    7992
+   ]
+  }
+ },
+ {
+  "time": 1796821842002,
+  "duration": 14211.473,
+  "passed": 2,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 2,
+  "tests": {
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 1 › TC for CRM Application": [
+    "p",
+    6452
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for CRM Application @smoke": [
+    "p",
+    6485
+   ]
+  }
+ },
+ {
+  "time": 1796822075165,
+  "duration": 15302.153,
+  "passed": 2,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 4,
+  "tests": {
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 1 › TC for Google Application": [
+    "p",
+    2698
+   ],
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 1 › TC for CRM Application": [
+    "p",
+    2751
+   ],
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 1 › TC for OpenCart Application": [
+    "f",
+    7259
+   ],
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 2 › TC for Facebook Application": [
+    "s",
+    0
+   ]
+  }
+ },
+ {
+  "time": 1796822139631,
+  "duration": 14522.653,
+  "passed": 2,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 4,
+  "tests": {
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 1 › TC for Google Application": [
+    "p",
+    2963
+   ],
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 1 › TC for CRM Application": [
+    "p",
+    2543
+   ],
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 1 › TC for OpenCart Application": [
+    "f",
+    6942
+   ],
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 2 › TC for Facebook Application": [
+    "s",
+    0
+   ]
+  }
+ },
+ {
+  "time": 1796822321711,
+  "duration": 15369.649,
+  "passed": 2,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 4,
+  "tests": {
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 1 › TC for Google Application": [
+    "p",
+    2636
+   ],
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 1 › TC for CRM Application": [
+    "p",
+    3268
+   ],
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 1 › TC for OpenCart Application": [
+    "f",
+    6893
+   ],
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 2 › TC for Facebook Application": [
+    "s",
+    0
+   ]
+  }
+ },
+ {
+  "time": 1796832532158,
+  "duration": 30074.579999999998,
+  "passed": 2,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 4,
+  "tests": {
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 1 › TC for Google Application": [
+    "p",
+    4751
+   ],
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 1 › TC for CRM Application": [
+    "p",
+    3614
+   ],
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 1 › TC for OpenCart Application": [
+    "f",
+    8156
+   ],
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 2 › TC for Facebook Application": [
+    "s",
+    0
+   ]
+  }
+ },
+ {
+  "time": 1796835418468,
+  "duration": 12977.565999999999,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/TC052_GroupingOfTest.spec.ts::This is a test suite - 1 › TC for OpenCart Application": [
+    "f",
+    8278
+   ]
+  }
+ },
+ {
+  "time": 1796836215884,
+  "duration": 11294.856,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for OpenCart Application @functional": [
+    "f",
+    7937
+   ]
+  }
+ },
+ {
+  "time": 1796836280331,
+  "duration": 9920.989000000001,
+  "passed": 2,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 2,
+  "tests": {
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for Google Application @regression": [
+    "p",
+    5657
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for Facebook Application @regression": [
+    "p",
+    6313
+   ]
+  }
+ },
+ {
+  "time": 1796836418475,
+  "duration": 69.33299999999986,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 0,
+  "tests": {}
+ },
+ {
+  "time": 1796836456936,
+  "duration": 12828.917000000001,
+  "passed": 4,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 4,
+  "tests": {
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for Google Application @regression": [
+    "p",
+    4134
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for CRM Application @smoke": [
+    "p",
+    5436
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for Facebook Application @regression": [
+    "p",
+    5116
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for OpenCart Application {tag:'@smoke'}": [
+    "p",
+    3331
+   ]
+  }
+ },
+ {
+  "time": 1796836852448,
+  "duration": 19550.666,
+  "passed": 4,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 5,
+  "tests": {
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for Google Application @regression": [
+    "p",
+    5556
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for CRM Application @smoke": [
+    "p",
+    5592
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for Facebook Application @regression": [
+    "p",
+    6272
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for OpenCart Application @functional": [
+    "f",
+    9298
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for OpenCart Application {tag:'@smoke'}": [
+    "p",
+    3792
+   ]
+  }
+ },
+ {
+  "time": 1796837261307,
+  "duration": 19551.551000000007,
+  "passed": 5,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 5,
+  "tests": {
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for Google Application @regression": [
+    "p",
+    5268
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for CRM Application @smoke": [
+    "p",
+    5711
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for Facebook Application @regression": [
+    "p",
+    8504
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for OpenCart Application @functional": [
+    "p",
+    5237
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for OpenCart Application {tag:'@smoke'}": [
+    "p",
+    2358
+   ]
+  }
+ },
+ {
+  "time": 1796837451026,
+  "duration": 18846.973,
+  "passed": 5,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 5,
+  "tests": {
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for Google Application @regression": [
+    "p",
+    3345
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for CRM Application @smoke": [
+    "p",
+    2625
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for Facebook Application @regression": [
+    "p",
+    4017
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for OpenCart Application @functional": [
+    "p",
+    2342
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for OpenCart Application {tag:'@smoke'}": [
+    "p",
+    2033
+   ]
+  }
+ },
+ {
+  "time": 1796837731810,
+  "duration": 37147.958,
+  "passed": 4,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 5,
+  "tests": {
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for Google Application @regression": [
+    "p",
+    4403
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for CRM Application @smoke": [
+    "p",
+    4759
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for Facebook Application @regression": [
+    "p",
+    5417
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for OpenCart Application @functional": [
+    "f",
+    8099
+   ],
+   "chromium::tests/TC053_TagsInPlaywright.spec.ts::TC for OpenCart Application {tag:'@smoke'}": [
+    "p",
+    3020
+   ]
+  }
+ },
+ {
+  "time": 1796883689133,
+  "duration": 7246.722,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/TC055_StoreSession.spec.ts::Test for Opencart login": [
+    "p",
+    4911
+   ]
+  }
+ },
+ {
+  "time": 1796884086256,
+  "duration": 7660.0650000000005,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/TC056_ReuseStoredSession.spec.ts::Tets for Cart page": [
+    "p",
+    4297
+   ]
+  }
+ },
+ {
+  "time": 1796884115251,
+  "duration": 7117.15,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/TC056_ReuseStoredSession.spec.ts::Tets for Cart page": [
+    "p",
+    4413
+   ]
+  }
+ },
+ {
+  "time": 1796884784996,
+  "duration": 962.1229999999999,
+  "passed": 3,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 3,
+  "tests": {
+   "chromium::tests/TC057_Hooks.spec.ts::Test for open aplication": [
+    "p",
+    3
+   ],
+   "chromium::tests/TC057_Hooks.spec.ts::Test for register process in aplication": [
+    "p",
+    3
+   ],
+   "chromium::tests/TC057_Hooks.spec.ts::Test for login in  aplication": [
+    "p",
+    4
+   ]
+  }
+ },
+ {
+  "time": 1796885103821,
+  "duration": 1047.081,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/TC057_Hooks.spec.ts::Test for login in  aplication": [
+    "p",
+    3
+   ]
+  }
+ },
+ {
+  "time": 1796885497386,
+  "duration": 41090.59,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/AS001_OrangeHRMTitleUrlValidation.spec.ts::OrangeHRM - Title & URL Validation": [
+    "p",
+    37211
+   ]
+  }
+ },
+ {
+  "time": 1796888039244,
+  "duration": 116704.2,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/AS026_Codegen_OrangeHRM.spec.ts::test": [
+    "f",
+    30958
+   ]
+  }
+ },
+ {
+  "time": 1796888224888,
+  "duration": 52099.227999999996,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/AS026_Codegen_OrangeHRM.spec.ts::test": [
+    "f",
+    2218
+   ]
+  }
+ }
+]

@@ -12,14 +12,21 @@ test("Test for Opencart login", async ({ page }) => {
     //Page.context(): BrowserContext : Get the browser context that the page belongs to.
 
     /*
-    storeState(): Returns storage state for this browser context, contains current cookies, 
-    local storage snapshot, IndexedDB snapshot, origin private file system snapshot and virtual WebAuthn credentials.
+    storageState(): Returns storage state for this browser context, 
+    which contains current cookies, local storage snapshot, IndexedDB snapshot, 
+    origin private file system snapshot and virtual WebAuthn credentials.
     
-    To store surrent session in to session.json file
-    create folder auth in root directory of project
-    and add path in storageState() 
-    when you run test automatically current browser session will be added
-    into session.json file and it will attached into auth folder
+    StorageState
+    ==================
+    - Here In PW we can store login session and reuse it for further test
+    - To store current session in to 'session.json' file
+        -- create folder auth in root directory of project
+        -- add path in storageState() 
+    - when you run test, automatically current browser session will be added into session.json file 
+    and it will be attached into auth folder.
+
+    To reuse
+    test.use({storageState:"auth/session.json"})
     */
 
     await page.context().storageState({ path: "auth/session.json" });

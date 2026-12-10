@@ -40,6 +40,6 @@ test("Test for register process in aplication", () => {
 
 test("Test for login in  aplication", () => {
 
-    console.log("use logedin!");
+    console.log("use logged in...!");
 
 })

@@ -17,7 +17,6 @@ object based tag added in version 1.40 or 45 {tag:"@smoke"}
 
 */
 
-
 import { test, expect } from "@playwright/test";
 
 test("TC for Google Application @regression", async ({ page }) => {
